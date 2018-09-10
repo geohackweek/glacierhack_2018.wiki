@@ -24,8 +24,12 @@
 
     `git fetch upstream`
 
-6. Adding changes from 'upstream' to your fork
+7. Adding changes from 'upstream' to your fork
 
     `git merge upstream`
 
     Quit the `vim` editor by typing: `:wq`
+
+8. Add the change to your fork on GitHub
+    
+    'git push'
