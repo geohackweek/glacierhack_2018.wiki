@@ -32,4 +32,4 @@
 
 8. Add the change to your fork on GitHub
     
-    'git push'
+    `git push`
