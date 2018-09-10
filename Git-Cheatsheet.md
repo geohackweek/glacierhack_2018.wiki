@@ -15,3 +15,17 @@
 4. Push changes to the master branch on github.com
 
     `git push`
+
+5. Adding a named 'upstream' from a forked repository
+
+    `git remote add upstream https://github.com/geohackweek/glacierhack_2018`
+
+6. Pull latest changes from 'upstream'
+
+    `git fetch upstream`
+
+6. Adding changes from 'upstream' to your fork
+
+    `git merge upstream`
+
+    Quit the `vim` editor by typing: `:wq`
