@@ -16,7 +16,7 @@
 
     `git commit -m "My commit message for the change"`
 
-3. Pull changes from the master branch
+3. Pull changes from the master branch on github.com
 
     `git pull`
 
@@ -36,10 +36,14 @@
 
     `git merge upstream`
 
-    Quit the `vim` editor by typing: `:wq`
+    Quit the `vim` editor by first hitting the 'esc' key and then type: `:wq`
 
 8. Add the change to your fork on GitHub
     
     `git push`
 
 9. From your GitHub fork, click "New Pull Request" and initiate a pull request for upstream repo so others can integrate your change.
+
+## Links
+
+* [Git cheatsheet from GitHub](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
