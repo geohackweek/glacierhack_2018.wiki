@@ -24,6 +24,7 @@ How can we shape this information into a well defined data science problem that 
 Shashank Bhushan - Glaciology and Geospatial Image Analysis  
 
 **Team**  
+Elad Dente - Hydro-Geomorphology
 Håvard Holm - Applied Mathematics  
 Daniel Howard - Applied Mathematics  
 Michelle Hu - Hydrology - Snow Water Runoff  
