@@ -17,6 +17,9 @@ Wei Wei - Geophysics - Ice Sheets and Ocean Interactions
 **Data Science Lead**  
 Friedrich Knuth - Data Science Methods and Geospatial Image Analysis  
 
+## Dataset
+[Khumbu Time Series](https://github.com/geohackweek/glacierhack_2018/wiki/Dataset)
+
 
 ## Data Science Questions (What?)
 * Can we quantify inter-annual changes in digital elevation models that represent glacial mass balance?  
@@ -41,7 +44,7 @@ Friedrich Knuth - Data Science Methods and Geospatial Image Analysis
 **Day 2)**  
 What can we realistically accomplished during our time together?    
 * scope out some products we want to produce by the end of the week  
-* [choose the tools and libraries we want to work with an explore](https://github.com/geohackweek/glacierhack_2018/wiki/Resources-for-literature-and-relevant-python-libraries) . 
+* [choose the tools and libraries we want to work with an explore](https://github.com/geohackweek/glacierhack_2018/wiki/Resources-for-literature-and-relevant-python-libraries)  
 * identify who wants to take on what and how it all fits together  
 
 
