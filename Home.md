@@ -41,7 +41,7 @@ Friedrich Knuth - Data Science Methods and Geospatial Image Analysis
 **Day 2)**  
 What can we realistically accomplished during our time together?    
 * scope out some products we want to produce by the end of the week  
-* choose the tools and libraries we want to work with an explore  
+* [choose the tools and libraries we want to work with an explore](https://github.com/geohackweek/glacierhack_2018/wiki/Resources-for-literature-and-relevant-python-libraries) . 
 * identify who wants to take on what and how it all fits together  
 
 
