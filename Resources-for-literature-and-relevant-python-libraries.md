@@ -7,7 +7,7 @@ Library for reading/writing raster and doing raster/vector manipulation, timeser
 * [imview](https://github.com/dshean/imview)  
 [Matplotlib](https://matplotlib.org/index.html) based geospatial data viewer
 * [xarrays](http://xarray.pydata.org/en/stable/)  
-
+[GeoHackweek tutorial from Joe Hamman](https://github.com/jhamman/xarray_tutorial/tree/master/tutorial)
 * Avaialble utilities for time series analysis  
   * http://xarray.pydata.org/en/stable/time-series.html
   * http://atedstone.github.io/rate-of-change-maps/
