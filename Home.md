@@ -1,25 +1,7 @@
 # GlacierHack 2018
+Exploring the data science landscape to perform time series analysis on DEMs (digital elevation models). 
 
-## Science Objective (What?)
-* Capture inter-annual changes in digital elevation that represent glacial mass balance 
-* Improve time series analysis methods for changes in digital elevation models (DEMs)
-* Raster DEM differencing can be thought of as image analysis or pure statistical problems on a 4 dimensional array
-* Explore solutions at scale. Transform a time series of co-registered DEMs into xarray objects and process on pangeo. Pangeo is a kubernetes powered jupyterhub configuration that enables distributed data processing and analysis.
-
-
-## Relevance (So What?)
-* Predict the fate of glaciers and impact for water resource management. How much water is being released / added to the system?  
-* Explore if methods developed for this dataset be applied to other glacier systems, such as glaciers that experience periodic surges.  
-* Explore the underlying math used to solve DEM differencing and image analysis problems.  
-  
-
-
-## Objectives (Now What?)
-How can we shape this information into a well defined data science problem that can be accomplished during our time together?  
-* Identify the dataset (done!)
-* Choose the tools and libraries we want to work with
-* Scope out some products we want to produce by the end of the week
-
+## Team
 **Team Lead**  
 Shashank Bhushan - Glaciology and Geospatial Image Analysis  
 
@@ -34,4 +16,48 @@ Wei Wei - Geophysics - Ice Sheets and Ocean Interactions
 
 **Data Science Lead**  
 Friedrich Knuth - Data Science Methods and Geospatial Image Analysis  
+
+
+## Data Science Questions (What?)
+* Can we quantify inter-annual changes in digital elevation models that represent glacial mass balance?  
+* Can we improve upon time series analysis methods cappturing changes in digital elevation models (DEMs)?  
+* What can we learn from image analysis and statistical methods (machine learning), applied to this 4 dimensional array?  
+* How do our solutions perform at scale? Can we leverage the xarray stack and processing power of a Pangeo? Pangeo is a kubernetes powered jupyterhub configuration that enables distributed data processing and analysis through dask and xarray.  
+
+
+## Relevance (So What?)
+* Predict the fate of glaciers and impact for water resource management. How much water is being released / added to the system?  
+* Explore if methods developed for this dataset can be applied to other glacier systems, such as glaciers that experience periodic surges. Is the trend fitting robust to systems that experience high variability?  
+* Learn things.  
+
+
+## Objectives (Now What?)
+**Day 1)**  
+* Form a team (done!)
+* Identify the dataset (done!)  
+* Identify the data science questions (done but also in progress... you know)
+* 
+
+**Day 2)**  
+What can we realistically accomplished during our time together?    
+* scope out some products we want to produce by the end of the week  
+* choose the tools and libraries we want to work with an explore  
+* identify who wants to take on what and how it all fits together  
+
+
+## Product Ideas (add libraries in parentheses)  
+* Simple notebook to open and visualize co-registered DEM models (pygeotools, rasterio, matplotlib)  
+* Interactive iPython Widget - 2D plot - altitude vs time with lat and lon sliders (ipywidgets)  
+* Interactive iPython Widget - raster images - rendering elevation as color relative to the mean (ipywidgets)  
+* Getting a stack of GeoTIFF raster DEMs into an nD xarray object, then performing some basic manipulations of the elevation time series in xarray (xarray)  
+* Getting a stack of GeoTIFF raster DEMs into a Dask array and performing distributed computing on pangeo.pydata.org (xarray and dask)  
+* Exploring our dataset and products in Google Earth Engine  
+
+
+## Roles
+GitHub Integrator: Joachim
+
+
+
+
 
