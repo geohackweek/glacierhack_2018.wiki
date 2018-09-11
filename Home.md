@@ -6,7 +6,7 @@ Exploring the data science landscape to perform time series analysis on DEMs (di
 Shashank Bhushan - Glaciology and Geospatial Image Analysis  
 
 **Team**  
-Elad Dente - Hydro-Geomorphology
+Elad Dente - Hydro-Geomorphology  
 Håvard Holm - Applied Mathematics  
 Daniel Howard - Applied Mathematics  
 Michelle Hu - Hydrology - Snow Water Runoff  
@@ -31,15 +31,14 @@ Friedrich Knuth - Data Science Methods and Geospatial Image Analysis
 ## Relevance (So What?)
 * Predict the fate of glaciers and impact for water resource management. How much water is being released / added to the system?  
 * Explore if methods developed for this dataset can be applied to other glacier systems, such as glaciers that experience periodic surges. Is the trend fitting robust to systems that experience high variability?  
-* Learn things.  
+* Learn new data science methods.    
 
 
 ## Objectives (Now What?)
 **Day 1)**  
 * Form a team (done!)
 * Identify the dataset (done!)  
-* Identify the data science questions (done but also in progress... you know)
-* 
+* Identify the data science questions (done but also in progress... you know)  
 
 **Day 2)**  
 What can we realistically accomplished during our time together?    
