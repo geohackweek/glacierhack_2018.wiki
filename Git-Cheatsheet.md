@@ -16,7 +16,7 @@
 
     `git push`
 
-5. Adding a named 'upstream' from a forked repository
+5. Adding a named 'upstream' from a forked repository (only need to do this once)
 
     `git remote add upstream https://github.com/geohackweek/glacierhack_2018`
 
@@ -33,3 +33,5 @@
 8. Add the change to your fork on GitHub
     
     `git push`
+
+9. From your GitHub fork, click "New Pull Request" and initiate a pull request for upstream repo so others can integrate your change.
