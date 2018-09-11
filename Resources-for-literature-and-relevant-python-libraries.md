@@ -14,7 +14,7 @@ Library for reading/writing raster and doing raster/vector manipulation, timeser
 
 * [README](https://github.com/dshean/pygeotools/blob/master/README.md) of pygeotools’ time series module
 
-*[RISE](https://github.com/damianavila/RISE) for jupyter presentations
+* [RISE](https://github.com/damianavila/RISE) for jupyter presentations
 
 ## Data File type:
 
