@@ -15,6 +15,7 @@ matplotlib based geospatial data viewer
 * Avaialble utilities for time series analysis
 http://xarray.pydata.org/en/stable/time-series.html
 http://atedstone.github.io/rate-of-change-maps/
+
 #readme of pygeotools’ time series module
 
 * Data File type:- Geotiffs of Digital Elevation Models (DEMs) ESRI Shapefiles
