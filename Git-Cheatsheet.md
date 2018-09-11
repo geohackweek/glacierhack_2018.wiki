@@ -4,6 +4,14 @@
 
     `git add my_file.txt`
 
+   _OR_
+
+   Adding all changed files of a local repository for a commit
+
+    `git add .` _or_ `git add --all`
+
+   The dot ('.') stands for adding every file and folder under the current directory.
+
 2. Commit a change
 
     `git commit -m "My commit message for the change"`
