@@ -2,7 +2,7 @@ DEMs are also known as geo-referenced raster images images of earth with embedde
 
 https://drive.google.com/drive/folders/0B5c3UTO8DDZwdmpYaFlXa1BkM0U?usp=sharing
 **Available WorldView/GeoEye DEM Time Series for Khumbu**
-file:///home/shashank/learning/geohackweek/dem_coreg/dem_gallery.png
+
 
 Composite DEM at 8-m posting for full area:
 - hma_20170716_mos_8m_warp_dzfilt_0.00-100.00_gaussfill-tile-0.tif
