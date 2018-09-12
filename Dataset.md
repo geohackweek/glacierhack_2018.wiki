@@ -26,3 +26,6 @@ Composite DEM at 8-m posting for full area:
 
 **Gallery showing all the available DEMs**
 ![DEM Time Series available](https://github.com/geohackweek/glacierhack_2018/blob/master/figures/dem_gallery.png)
+
+**Glacier Shapefile**  
+[Khumbu glacier shapefile](https://drive.google.com/open?id=124fWDIGBHo5LQgdRj4B4_MkjLEE111vr)
