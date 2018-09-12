@@ -34,7 +34,7 @@
 
 7. Adding changes from 'upstream' to your fork
 
-    `git merge upstream`
+    `git merge upstream/master`
 
     Quit the `vim` editor by first hitting the 'esc' key and then type: `:wq`
 
