@@ -21,5 +21,5 @@ See NSIDC page for additional details:
 Composite DEM at 8-m posting for full area:
 - hma_20170716_mos_8m_warp_dzfilt_0.00-100.00_gaussfill-tile-0.tif
 
-**Links to subsets**
+**Links to subsets**  
 32m resolution: https://drive.google.com/drive/folders/14xPvQ3xqk3ucXdlZKfcNFRreGukR0QkQ?usp=sharing
