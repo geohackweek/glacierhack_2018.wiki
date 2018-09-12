@@ -23,7 +23,7 @@ Friedrich Knuth - Data Science Methods and Geospatial Image Analysis
 
 ## Data Science Questions (What?)
 * Can we quantify inter-annual changes in digital elevation models that represent glacial mass balance?  
-* Can we improve upon time series analysis methods cappturing changes in digital elevation models (DEMs)?  
+* Can we improve upon time series analysis methods capturing changes in digital elevation models (DEMs)?  
 * What can we learn from image analysis and statistical methods (machine learning), applied to this 4 dimensional array?  
 * How do our solutions perform at scale? Can we leverage the xarray stack and processing power of a Pangeo? Pangeo is a kubernetes powered jupyterhub configuration that enables distributed data processing and analysis through dask and xarray.  
 
