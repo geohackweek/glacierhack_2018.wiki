@@ -1,5 +1,3 @@
-# Background reading, information
-
 * [GDAL (Geospatial Data Abstraction Library)](https://www.gdal.org/)
 
 * Co-registration and bias corrections of satellite elevation data sets for quantifying glacier thickness change (Nuth and Kaab, 2011) https://www.the-cryosphere.net/5/271/2011/tc-5-271-2011.html
