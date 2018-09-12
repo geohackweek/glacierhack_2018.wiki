@@ -23,3 +23,6 @@ Composite DEM at 8-m posting for full area:
 
 **Links to subsets**  
 32m resolution: https://drive.google.com/drive/folders/14xPvQ3xqk3ucXdlZKfcNFRreGukR0QkQ?usp=sharing
+
+**Gallery showing all the available DEMs**
+![DEM Time Series available](https://github.com/geohackweek/glacierhack_2018/blob/master/figures/dem_gallery.png)
