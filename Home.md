@@ -46,6 +46,16 @@ What can we realistically accomplished during our time together?
 * [choose the tools and libraries we want to work with an explore](https://github.com/geohackweek/glacierhack_2018/wiki/Resources-for-literature-and-relevant-python-libraries)  
 * identify who wants to take on what and how it all fits together  
 
+**Day 3)**
+Episodes and Leads:
+* Run [rainier_dem_example](https://github.com/geohackweek/tutorial_contents/blob/master/raster/notebooks/rainier_dem_example.ipynb) workflow on Khumbu dataset. Leads: Lynn, Havard  
+* Read DEMs into Xarray and compare performance to pygeotools operations. Leads: Joe, Shashank  
+* Visualizing and extracting elevation profiles from DEMs. Leads: Michelle, Elad  
+* Read in DEM data straight from Google Drive. Leads: Friedrich, Daniel  
+* Velocity maps using vmap ASP. Leads: Mei  
+
+Each episode will be delivered as a notebook presentation in the main folder, then compiled into a single presentation.
+
 
 ## Product Ideas (add libraries in parentheses)  
 * Simple notebook to open and visualize co-registered DEM models (pygeotools, rasterio, matplotlib)  
