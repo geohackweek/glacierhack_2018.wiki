@@ -44,6 +44,13 @@
 
 9. From your GitHub fork, click "New Pull Request" and initiate a pull request for upstream repo so others can integrate your change.
 
+**Change default editor**
+
+    `git config --global core.editor vim`
+
 ## Links
 
 * [Git cheatsheet from GitHub](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
+
+
+
